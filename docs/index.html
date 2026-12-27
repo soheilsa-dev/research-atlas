@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research Atlas for Zotero: find the papers most related to yours</title>
+<meta name="description" content="Free Zotero 11 plugin: see the 10 papers most related to the one you select, as a simple graph. Searches many databases, 59 publishers and sites, and papers about any country.">
+<link rel="canonical" href="https://soheilsa-dev.github.io/research-atlas/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Research Atlas for Zotero">
+<meta property="og:description" content="Free Zotero 11 plugin: see the 10 papers most related to the one you select, as a simple graph. Searches many databases, 59 publishers and sites, and papers about any country.">
+<meta property="og:url" content="https://soheilsa-dev.github.io/research-atlas/">
+<meta property="og:image" content="https://soheilsa-dev.github.io/research-atlas/images/graph.png">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Research Atlas for Zotero", "applicationCategory": "BrowserApplication", "applicationSubCategory": "Zotero plugin", "operatingSystem": "Windows, macOS, Linux", "softwareVersion": "1.4.1", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "downloadUrl": "https://github.com/soheilsa-dev/research-atlas/releases/latest", "url": "https://soheilsa-dev.github.io/research-atlas/", "codeRepository": "https://github.com/soheilsa-dev/research-atlas", "license": "https://opensource.org/licenses/MIT", "description": "Free Zotero 11 plugin: see the 10 papers most related to the one you select, as a simple graph. Searches many databases, 59 publishers and sites, and papers about any country.", "screenshot": "https://soheilsa-dev.github.io/research-atlas/images/graph.png"}
+</script>
+<style>
+:root{--btn:#fff;--bg:#fff;--fg:#1d1f23;--mut:#5b616b;--acc:#1b64be;--card:#f5f6f8;--line:#e2e4e8}
+@media (prefers-color-scheme:dark){:root{--btn:#0b0b0b;--bg:#16181c;--fg:#e8e9eb;--mut:#a0a6b0;--acc:#6aa9f2;--card:#1f2228;--line:#2c3038}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:980px;margin:0 auto;padding:40px 16px 64px}
+h1{font-size:clamp(28px,5vw,42px);line-height:1.15;margin:0 0 12px}h2{margin-top:48px}
+p.lead{font-size:19px;color:var(--mut);max-width:720px}
+.btn{display:inline-block;background:var(--acc);color:var(--btn);padding:12px 22px;border-radius:8px;text-decoration:none;font-weight:600;margin:12px 12px 0 0}
+.btn.alt{background:transparent;color:var(--fg);border:1px solid var(--line)}
+img{width:100%;height:auto;border:1px solid var(--line);border-radius:10px;margin:24px 0 8px}
+.cap{color:var(--mut);font-size:15px}
+ul.f{padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+ul.f li{background:var(--card);border-radius:10px;padding:16px}
+.new{background:var(--card);border-left:4px solid var(--acc);border-radius:6px;padding:12px 16px;max-width:720px}
+ol li{margin:6px 0}code{background:var(--card);padding:1px 6px;border-radius:4px}
+footer{color:var(--mut);font-size:14px;margin-top:56px;border-top:1px solid var(--line);padding-top:16px}
+a{color:var(--acc)}
+</style>
+</head>
+<body>
+<main>
+<h1>Research Atlas for Zotero</h1>
+<p class="lead">Select a paper in Zotero, click once, and see the <strong>10 papers most related to it</strong> as a simple graph: the nearer, the more related. A list beside it holds every related paper found, with links.</p>
+<a class="btn" href="https://github.com/soheilsa-dev/research-atlas/releases/latest">Download version 1.4.1 (.xpi)</a>
+<a class="btn alt" href="https://github.com/soheilsa-dev/research-atlas">Source on GitHub</a>
+
+<img src="images/graph.png" alt="A Zotero tab with a review of e-cigarettes in the middle of its 10 most related papers and a list of all related papers" width="1488" height="994">
+<p class="cap">Blue: in your paper's reference list. Orange: cites your paper. Green: similar topic.</p>
+
+<h2>What it does</h2>
+<ul class="f">
+<li><strong>Many databases at once.</strong> OpenAlex, Crossref, PubMed, Europe PMC, DOAJ, OpenAIRE, HAL, Zenodo, ERIC, bioRxiv, medRxiv and more. No account or key.</li>
+<li><strong>Citations and content together.</strong> A paper ranks high when it is close to yours in both. A similar title alone is not enough.</li>
+<li><strong>Search a publisher or site.</strong> Tick ScienceDirect, Springer, Wiley, IEEE, JSTOR, PLOS or any of 59 sites, and it is searched at once for papers like yours.</li>
+<li><strong>Papers about a country.</strong> Tick Romania and you get papers that study Romania, not papers printed there. Every country is in the list.</li>
+<li><strong>Eight ways to sort.</strong> Most relevant, most cited, most cited per year, newest, oldest, reviews first, journal, free PDF only.</li>
+<li><strong>Keep exploring.</strong> Put any paper in the centre of the graph, and go back.</li>
+</ul>
+
+<img src="images/sites.png" alt="The Journal list with publishers such as Frontiers, MDPI and ScienceDirect" width="1488" height="994" loading="lazy">
+<p class="cap">Tick a publisher to search it now. Another 24 sites, such as Google Scholar and ProQuest, allow no automatic search and open in your browser.</p>
+
+<h2>Install</h2>
+<ol>
+<li>Download <code>research-atlas-1.4.1.xpi</code> from the <a href="https://github.com/soheilsa-dev/research-atlas/releases/latest">latest release</a>. In Firefox, right-click it and choose <em>Save Link As…</em></li>
+<li>In Zotero, open <strong>Tools → Plugins → gear menu → Install Plugin From File…</strong> and choose the file.</li>
+<li>Select a paper and click the Research Atlas icon on the right.</li>
+</ol>
+<p>Needs Zotero 11. Tested on Windows 11; not yet run on macOS or Linux. Zotero updates it by itself.</p>
+
+<h2>Good to know</h2>
+<ul>
+<li>OpenAlex gives each network a free daily budget, enough for about 50 graphs. When it is used up, the page says when to try again.</li>
+<li>Items without a DOI are matched by title, and the page says so.</li>
+<li>A paper that never names a country cannot be found by country.</li>
+</ul>
+
+<h2>Privacy</h2>
+<ul class="f">
+<li><strong>Nothing until you click.</strong> Only when you open the atlas for an item are its title, abstract and DOI sent, to search for related papers.</li>
+<li><strong>No server, account or tracking.</strong> The plugin saves nothing and changes nothing in your library. Notes, tags, PDFs and annotations are never read.</li>
+<li><strong>Unpublished drafts.</strong> They are sent like any other item, so do not open the atlas for one that must stay private.</li>
+</ul>
+<p><a href="PRIVACY">Full privacy and security details</a> · <a href="TEST-REPORT">Test report</a> · <a href="https://github.com/soheilsa-dev/research-atlas/issues">Report a problem</a></p>
+
+<footer>Independent community plugin; not an official Zotero product, and not connected with the publishers and sites it searches. MIT License. Also by the same author: <a href="https://soheilsa-dev.github.io/byline-finder/">Byline Finder</a>.</footer>
+</main>
+</body>
+</html>

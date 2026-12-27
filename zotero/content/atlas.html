@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' resource:; style-src 'self' resource: 'unsafe-inline'; connect-src https://api.openalex.org https://api.crossref.org https://eutils.ncbi.nlm.nih.gov https://www.ebi.ac.uk https://doaj.org https://api.openaire.eu https://api.archives-ouvertes.fr https://zenodo.org https://api.ies.ed.gov https://en.wikipedia.org">
+<meta name="viewport" content="width=device-width">
+<title>Research Atlas</title>
+<link rel="stylesheet" href="atlas.css">
+<script src="atlas.js" type="module"></script>
+</head>
+<body>
+<header>
+  <button id="back" type="button" hidden>← Back</button>
+  <div id="centre"><h1 id="title">Research Atlas</h1><p id="meta"></p><details id="sources" hidden><summary></summary><ul></ul></details></div>
+</header>
+<form id="controls" hidden>
+  <div id="relations" role="group" aria-label="Relation to this paper"></div>
+  <label>Years <input id="from" type="number" inputmode="numeric" aria-label="From year"> – <input id="to" type="number" inputmode="numeric" aria-label="To year"></label>
+  <details class="pick" name="pick" id="countries"><summary></summary><div class="panel" role="group" aria-label="Countries"></div></details>
+  <details class="pick" name="pick" id="journals"><summary></summary><div class="panel" role="group" aria-label="Journals"></div></details>
+  <details class="pick" name="pick" id="databases"><summary></summary><div class="panel" role="group" aria-label="Databases"></div></details>
+  <label>Filter <input id="text" type="search" placeholder="title, author, journal, topic"></label>
+  <button id="reset" type="button">Reset</button>
+</form>
+<p id="searching" role="status" hidden></p>
+<div id="warnings" role="status"></div>
+<main>
+  <section id="stage" aria-label="Graph">
+    <p id="legend" hidden></p>
+    <svg id="svg" role="img" aria-label="This paper in the middle, its 10 most related papers around it. The list beside it holds the same papers."></svg>
+    <div id="tip" hidden></div>
+    <div id="message" role="status"></div>
+  </section>
+  <aside aria-label="Related papers">
+    <div id="listhead"><strong id="total"></strong><details class="pick" name="pick" id="sort"><summary></summary><div class="panel" role="radiogroup" aria-label="Sort"></div></details></div>
+    <ol id="list"></ol>
+  </aside>
+</main>
+</body>
+</html>

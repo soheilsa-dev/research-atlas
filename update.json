@@ -1,0 +1,19 @@
+{
+  "addons": {
+    "research-atlas@local": {
+      "updates": [
+        {
+          "version": "1.4.1",
+          "update_link": "https://github.com/soheilsa-dev/research-atlas/releases/download/v1.4.1/research-atlas-1.4.1.xpi",
+          "update_hash": "sha256:7909603a154d6a73bf1349ff4ff34934c4590c814b69eb973ef70f589ebf9906",
+          "applications": {
+            "zotero": {
+              "strict_min_version": "11.0",
+              "strict_max_version": "11.*"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

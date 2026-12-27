@@ -1,0 +1,16 @@
+{
+  "manifest_version": 2,
+  "name": "Research Atlas",
+  "version": "1.4.1",
+  "description": "Opens a graph of the papers most related to the selected item, with links to each of them.",
+  "author": "Research Atlas contributors",
+  "icons": { "48": "icon.svg", "96": "icon.svg" },
+  "applications": {
+    "zotero": {
+      "id": "research-atlas@local",
+      "update_url": "https://raw.githubusercontent.com/soheilsa-dev/research-atlas/main/update.json",
+      "strict_min_version": "11.0",
+      "strict_max_version": "11.*"
+    }
+  }
+}
